@@ -1,6 +1,6 @@
 /* eslint import/no-extraneous-dependencies: ["error", {"devDependencies": true}] */
 
-import 'primer-css/build/build.css';
+import '@primer/css/dist/primer.css';
 import React, { Component } from 'react';
 import ReactDOM from 'react-dom';
 import Clippy from 'react-icons/lib/go/clippy';
